@@ -4,6 +4,12 @@
 
 The entries under Video Shotcraft, Revideo, Show Lab and PaperTalker are **upstream author previews and method figures**, not videos rendered or benchmarked by this repository. Images are stored locally at their original bytes with pinned source commits, attribution and license files. Click an image for its original size; follow the demonstration links to see motion.
 
+## Awesome Code2Video — project trailer
+
+[Watch in English](../README.md#project-trailer) · [观看中文版](../README.zh-CN.md#项目宣传片) · 60 s
+
+This video was made by GPT-6.3 Astra. 本视频由 GPT-6.3 Astra 制作。
+
 ## Product promotion — Video Shotcraft
 
 ![Upstream Video Shotcraft shot previews](../assets/upstream/shotcraft.webp)

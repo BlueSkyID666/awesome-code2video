@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13
+
+- Added a 60-second project trailer made by GPT-6.3 Astra to the [English](README.md#project-trailer) and [Chinese](README.zh-CN.md#项目宣传片) READMEs and linked both versions from the gallery.
+
 ## 2026-12-12
 
 - Added the [Rapidata LLM to Animation top five](docs/leaderboards.md#rapidata-llm-to-animation) to the bilingual rankings and catalog. This dated human preference snapshot is independent of the daily AA and Compass sync.

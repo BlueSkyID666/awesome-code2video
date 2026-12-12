@@ -4,6 +4,12 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 
 [简体中文](README.zh-CN.md) · [Daily model rankings](docs/leaderboards.md) · [Creative coding tutorials](docs/project-guide.zh-CN.md#学习资源) · [Project gallery](docs/gallery.md) · [Timeline](docs/timeline.md) · [Research guide (中文)](docs/article.zh-CN.md)
 
+## Project trailer
+
+**This video was made by GPT-6.3 Astra.** · 60 seconds · [中文版](README.zh-CN.md#项目宣传片)
+
+https://github.com/user-attachments/assets/fbe7169b-f013-4b4a-aae4-4482d721097c
+
 ## Contents
 
 - [Top five models](#top-five-models)

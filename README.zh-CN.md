@@ -4,6 +4,12 @@
 
 [English](README.md) · [每日模型榜单](docs/leaderboards.md) · [创意编程教材](docs/project-guide.zh-CN.md#学习资源) · [作品画廊](docs/gallery.md) · [发展时间线](docs/timeline.md) · [知乎长文](docs/article.zh-CN.md)
 
+## 项目宣传片
+
+**本视频由 GPT-6.3 Astra 制作。** · 60 秒 · [English version](README.md#project-trailer)
+
+https://github.com/user-attachments/assets/4df70c98-5d8f-4b8c-bc47-714628d19e83
+
 ## 分类目录
 
 - [模型榜单前五名](#模型榜单前五名)
