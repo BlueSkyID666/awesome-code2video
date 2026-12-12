@@ -8,6 +8,7 @@ Repository: https://github.com/orange90/awesome-code2video
 Structured catalog: https://github.com/orange90/awesome-code2video/blob/main/data/resources.json
 Visual guide: https://github.com/orange90/awesome-code2video/blob/main/docs/gallery.md
 Chinese project guide: https://github.com/orange90/awesome-code2video/blob/main/docs/project-guide.zh-CN.md
+Model rankings and Rapidata snapshot: https://github.com/orange90/awesome-code2video/blob/main/docs/leaderboards.md
 Benchmark comparison: https://github.com/orange90/awesome-code2video/blob/main/docs/benchmarks.zh-CN.md
 
 Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.
@@ -74,6 +75,7 @@ Text/vision and provider video tokens are distinct billing units. Check upstream
 - [DATAREEL](https://arxiv.org/abs/2604.25220): Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing.
 - [Animation2Code](https://arxiv.org/abs/2606.28593): Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate.
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864): End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review.
+- [Rapidata LLM to Animation](https://www.benchmark.ai/llm-to-animation): People compare the opening seven seconds of Three.js animations generated from the same prompt. Use it to compare visual appeal. Check adherence to the brief and audio separately.
 
 ## Video-model comparisons
 

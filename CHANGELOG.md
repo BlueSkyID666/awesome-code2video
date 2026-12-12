@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- Added the [Rapidata LLM to Animation top five](docs/leaderboards.md#rapidata-llm-to-animation) to the bilingual rankings and catalog. This dated human preference snapshot is independent of the daily AA and Compass sync.
+
 ## 2026-12-05
 
 - Added ALGOGEN, VisPhyWorld / VisPhyBench, LAVE, canvas-sketch and p5.js. Added Data Director to the timeline, VisualEDU to the evaluation guide, creative-coding textbooks and a Three.js examples link.

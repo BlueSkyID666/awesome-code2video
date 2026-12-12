@@ -24,7 +24,19 @@
 
 <!-- LEADERBOARDS:START -->
 
-最近同步于 **2026-12-12 22:50:21（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
+**Rapidata LLM to Animation · Overall**
+
+**2026-12-12 独立快照** · 36 个模型参评。观众比较同题 Three.js 动画的前 7 秒。[查看完整原榜](https://www.benchmark.ai/llm-to-animation)
+
+| 排名 | 模型 | 提供方 | 得分 ↑（95% 置信区间） |
+|---:|---|---|---:|
+| 1 | gpt-6.3-astra | OpenAI | 1500 ± 24 |
+| 2 | gemini-4-neon | Google | 1454 ± 21 |
+| 3 | gemini-4-carbon | Google | 1385 ± 20 |
+| 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
+| 5 | gemini-4-argon | Google | 1290 ± 16 |
+
+AA 和 Compass 最近同步于 **2026-12-12 22:50:21（北京时间，UTC+8）**。 [查看完整榜单与指标说明](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -70,7 +82,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 42 个工具与研究项目。原始资料核对日期为 2026-12-05。
+主清单收录 43 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 ## 媒体与动画基础
 
@@ -134,6 +146,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - 由数据表、表达意图、时长与风格参考生成可执行数据动画及同步字幕的评测。适合评估动态图表叙事，留意数值与字幕同步。（2026 · 论文与公开评测 · [源码](https://github.com/vis-nlp/DataReel) · [项目页](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [详解](docs/project-guide.zh-CN.md#datareel)）
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - 从参考视频重建可执行网页动画，分开评估外观与时间动态是否一致。适合看参考动画还原，比较模型时对齐输入帧率。（2026 · 论文与作者案例 · [源码](https://github.com/anya-ji/animation2code) · [项目页](https://anya-ji.github.io/animation2code-website/)）
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - 在不提供生图、生视频模型的环境中，评估 Agent 按要求交付完整音视频的能力。比较对象含模型与 Agent 工具环境，API 费用不含渲染和人工审片。（2026 · 论文与费用表）
+- [Rapidata LLM to Animation](https://www.benchmark.ai/llm-to-animation) - 观众两两比较同题生成的 Three.js 动画的前 7 秒。适合判断短动画能否吸引观众。需求遵循和音画同步需另行评估。（2026 · 人工偏好榜与评测协议 · [评测方法](https://www.benchmark.ai/llm-to-animation/methodology)）
 
 <!-- CATALOG:END -->
 

@@ -1,6 +1,24 @@
 # 代码视频模型能力榜单 · Code-to-video leaderboards
 
-最近同步于 **2026-12-12 22:50:21（北京时间，UTC+8）**。每天北京时间 08:17 计划核对两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+AA 和 Compass 最近同步于 **2026-12-12 22:50:21（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+
+## Rapidata LLM to Animation
+
+**2026-12-12 独立快照** · 36 个模型参评。观众比较同题 Three.js 动画的前 7 秒。[查看完整原榜](https://www.benchmark.ai/llm-to-animation)
+
+| 排名 | 模型 | 提供方 | 得分 ↑（95% 置信区间） |
+|---:|---|---|---:|
+| 1 | gpt-6.3-astra | OpenAI | 1500 ± 24 |
+| 2 | gemini-4-neon | Google | 1454 ± 21 |
+| 3 | gemini-4-carbon | Google | 1385 ± 20 |
+| 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
+| 5 | gemini-4-argon | Google | 1290 ± 16 |
+
+原榜选择 v1 的 Overall，涵盖所有模型和类别。此处列出前五名。200 道题共收集了 1,147,795 份回答。评审看不到提示词或代码，分别选出更喜欢和更愿意继续看的片段。Rapidata 用 Bradley–Terry 模型估计相对偏好。此分数不能与 AA 的 Elo 或 Compass 的平均名次直接比较。
+
+这份快照不随每日榜单刷新。GPT-6.3 Astra 与 GPT-6 Astra 是不同版本。本次未核实 GPT-6.3 Astra 的推理档位或单样本美元费用。[评测方法](https://www.benchmark.ai/llm-to-animation/methodology) · [模型设置](https://www.benchmark.ai/llm-to-animation/settings) · [快照数据](../data/rapidata-2026-12-12.json)
+
+This dated snapshot measures viewing preference. Scores cannot be compared across benchmarks. The inference setting and cost per sample for GPT-6.3 Astra remain unverified.
 
 ## Code2Video-AA
 

@@ -926,6 +926,24 @@
         "use_note_en": "Try a force or particle sketch from The Nature of Code, change one parameter, then export a short loop with saveGif().",
         "use_note_zh": "可从配套教材《The Nature of Code》挑一个力或粒子系统的示例，改一个参数，用 saveGif() 导出短动图。"
       }
+    },
+    {
+      "id": "rapidata-llm-to-animation",
+      "name": "Rapidata LLM to Animation",
+      "category": "benchmarks",
+      "year": 2026,
+      "summary_en": "People compare the opening seven seconds of Three.js animations generated from the same prompt.",
+      "summary_zh": "观众两两比较同题生成的 Three.js 动画的前 7 秒。",
+      "links": {
+        "leaderboard": "https://www.benchmark.ai/llm-to-animation",
+        "methodology": "https://www.benchmark.ai/llm-to-animation/methodology"
+      },
+      "selection": {
+        "evidence_en": "Human preference leaderboard and evaluation protocol",
+        "evidence_zh": "人工偏好榜与评测协议",
+        "use_note_en": "Use it to compare visual appeal. Check adherence to the brief and audio separately.",
+        "use_note_zh": "适合判断短动画能否吸引观众。需求遵循和音画同步需另行评估。"
+      }
     }
   ]
 }

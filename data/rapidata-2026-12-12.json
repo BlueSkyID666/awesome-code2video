@@ -1,0 +1,49 @@
+{
+  "benchmark": "Rapidata LLM to Animation v1",
+  "source": "https://www.benchmark.ai/llm-to-animation",
+  "date": "2026-12-12",
+  "view": "Overall",
+  "models": "All models",
+  "categories": "All categories",
+  "total_models": 36,
+  "prompts": 200,
+  "clip_seconds": 7,
+  "responses": 1147795,
+  "top_five": [
+    {
+      "rank": 1,
+      "model": "gpt-6.3-astra",
+      "provider": "OpenAI",
+      "score": 1500,
+      "ci95_half_width": 24
+    },
+    {
+      "rank": 2,
+      "model": "gemini-4-neon",
+      "provider": "Google",
+      "score": 1454,
+      "ci95_half_width": 21
+    },
+    {
+      "rank": 3,
+      "model": "gemini-4-carbon",
+      "provider": "Google",
+      "score": 1385,
+      "ci95_half_width": 20
+    },
+    {
+      "rank": 4,
+      "model": "claude-fable-5.2",
+      "provider": "Anthropic",
+      "score": 1384,
+      "ci95_half_width": 18
+    },
+    {
+      "rank": 5,
+      "model": "gemini-4-argon",
+      "provider": "Google",
+      "score": 1290,
+      "ci95_half_width": 16
+    }
+  ]
+}

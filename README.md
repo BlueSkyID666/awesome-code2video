@@ -24,7 +24,19 @@ Tools and research for generating, revising and evaluating videos with code. Sta
 
 <!-- LEADERBOARDS:START -->
 
-Last synced **2026-12-12 22:50:21 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
+**Rapidata LLM to Animation · Overall**
+
+**2026-12-12 snapshot** · 36 models. Viewers compared the first 7 seconds of Three.js animations made from the same prompt. [Full leaderboard](https://www.benchmark.ai/llm-to-animation)
+
+| Rank | Model | Provider | Score ↑ (95% CI) |
+|---:|---|---|---:|
+| 1 | gpt-6.3-astra | OpenAI | 1500 ± 24 |
+| 2 | gemini-4-neon | Google | 1454 ± 21 |
+| 3 | gemini-4-carbon | Google | 1385 ± 20 |
+| 4 | claude-fable-5.2 | Anthropic | 1384 ± 18 |
+| 5 | gemini-4-argon | Google | 1290 ± 16 |
+
+AA and Compass last synced **2026-12-12 22:50:21 (Beijing time, UTC+8)**. [Full rankings and metric definitions](docs/leaderboards.md)
 
 **Code2Video-AA**
 
@@ -68,7 +80,7 @@ The core production loop is: brief → storyboard → program → render → vis
 
 <!-- CATALOG:START -->
 
-The main list covers 42 tools and research projects. Catalog sources reviewed on 2026-12-05.
+The main list covers 43 tools and research projects. Catalog review dated 2026-12-05. [Later additions](CHANGELOG.md).
 
 ## Foundations
 
@@ -132,6 +144,7 @@ The main list covers 42 tools and research projects. Catalog sources reviewed on
 - [DATAREEL](https://arxiv.org/abs/2604.25220) - Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing (2026 · Paper and released benchmark · [code](https://github.com/vis-nlp/DataReel) · [project](https://data-reel.github.io/) · [Data Director](https://arxiv.org/abs/2408.03876) · [Guide (中文)](docs/project-guide.zh-CN.md#datareel)).
 - [Animation2Code](https://arxiv.org/abs/2606.28593) - Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate (2026 · Paper and author examples · [code](https://github.com/anya-ji/animation2code) · [project](https://anya-ji.github.io/animation2code-website/)).
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864) - End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review (2026 · Paper and cost tables).
+- [Rapidata LLM to Animation](https://www.benchmark.ai/llm-to-animation) - People compare the opening seven seconds of Three.js animations generated from the same prompt. Use it to compare visual appeal. Check adherence to the brief and audio separately (2026 · Human preference leaderboard and evaluation protocol · [methodology](https://www.benchmark.ai/llm-to-animation/methodology)).
 
 <!-- CATALOG:END -->
 

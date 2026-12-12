@@ -12,6 +12,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 from render_catalog import CATEGORIES as CATEGORY_LABELS, expected_outputs
+from update_leaderboards import rapidata_block
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,6 +25,12 @@ def main() -> int:
     reviewed = dt.date.fromisoformat(catalog["last_reviewed"])
     ids: set[str] = set()
     readmes = [(ROOT / name).read_text(encoding="utf-8") for name in ("README.md", "README.zh-CN.md")]
+    for chinese, text in zip((False, True), readmes):
+        if text.count(rapidata_block(chinese=chinese)) != 1:
+            errors.append("Rapidata preview missing, duplicated or stale in a README")
+    rankings = (ROOT / "docs/leaderboards.md").read_text(encoding="utf-8")
+    if rankings.count(rapidata_block(chinese=True, details=True)) != 1:
+        errors.append("Rapidata snapshot missing, duplicated or stale in docs/leaderboards.md")
     costs = (ROOT / 'docs/costs-and-tokens.md').read_text(encoding='utf-8')
     for item in catalog["resources"]:
         item_id = item.get("id", "")

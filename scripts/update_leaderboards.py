@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the daily rankings and bilingual README previews from the two official responses downloaded by CI."""
+"""Render the daily AA and Compass rankings alongside a dated Rapidata snapshot."""
 
 import argparse
 from datetime import datetime
@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "docs/leaderboards.md"
+RAPIDATA = ROOT / "data/rapidata-2026-12-12.json"
 
 
 class Tables(HTMLParser):
@@ -101,6 +102,56 @@ def compass_rows(source):
     return rows
 
 
+def rapidata_block(*, chinese, details=False):
+    """Preserve the independent snapshot date when the daily boards refresh."""
+    data = json.loads(RAPIDATA.read_text(encoding="utf-8"))
+    date = datetime.strptime(data["date"], "%Y-%m-%d").date().isoformat()
+    url = data["source"]
+    count = data["total_models"]
+    entries = data["top_five"]
+    if (RAPIDATA.name != f"rapidata-{date}.json" or url != "https://www.benchmark.ai/llm-to-animation"
+            or data["benchmark"] != "Rapidata LLM to Animation v1"
+            or (data["view"], data["models"], data["categories"]) != ("Overall", "All models", "All categories")
+            or len(entries) != 5 or len({r["model"] for r in entries}) != 5
+            or type(count) is not int or count < 5
+            or any(type(data[k]) is not int or data[k] < 1 for k in ("clip_seconds", "prompts", "responses"))):
+        raise ValueError("Invalid Rapidata snapshot identity, filters or coverage")
+    rows = []
+    previous = math.inf
+    for index, entry in enumerate(entries, 1):
+        score, margin = entry["score"], entry["ci95_half_width"]
+        if (entry["rank"] != index or type(score) is not int or type(margin) is not int
+                or margin < 0 or score > previous):
+            raise ValueError(f"Invalid Rapidata score or rank at row {index}")
+        previous = score
+        rows.append(f"| {index} | {label(entry['model'])} | {label(entry['provider'])} | {score} ± {margin} |")
+
+    title = "Rapidata LLM to Animation"
+    heading = f"## {title}" if details else f"**{title} · Overall**"
+    seconds = data["clip_seconds"]
+    if chinese:
+        note = (f"**{date} 独立快照** · {count} 个模型参评。观众比较同题 Three.js 动画的前 {seconds} 秒。"
+                f"[查看完整原榜]({url})")
+        header = "| 排名 | 模型 | 提供方 | 得分 ↑（95% 置信区间） |"
+    else:
+        note = (f"**{date} snapshot** · {count} models. Viewers compared the first {seconds} seconds of Three.js "
+                f"animations made from the same prompt. [Full leaderboard]({url})")
+        header = "| Rank | Model | Provider | Score ↑ (95% CI) |"
+    block = [heading, "", note, "", header, "|---:|---|---|---:|", *rows]
+    if details:
+        block += [
+            "", f"原榜选择 v1 的 Overall，涵盖所有模型和类别。此处列出前五名。{data['prompts']} 道题共收集了 "
+            f"{data['responses']:,} 份回答。评审看不到提示词或代码，分别选出更喜欢和更愿意继续看的片段。"
+            "Rapidata 用 Bradley–Terry 模型估计相对偏好。此分数不能与 AA 的 Elo 或 Compass 的平均名次直接比较。", "",
+            "这份快照不随每日榜单刷新。GPT-6.3 Astra 与 GPT-6 Astra 是不同版本。"
+            "本次未核实 GPT-6.3 Astra 的推理档位或单样本美元费用。"
+            f"[评测方法]({url}/methodology) · [模型设置]({url}/settings) · [快照数据](../data/{RAPIDATA.name})", "",
+            "This dated snapshot measures viewing preference. Scores cannot be compared across benchmarks. "
+            "The inference setting and cost per sample for GPT-6.3 Astra remain unverified.",
+        ]
+    return "\n".join(block)
+
+
 def homepage_preview(path, aa, compass, synced_at, chinese):
     start = "<!-- LEADERBOARDS:START -->"
     end = "<!-- LEADERBOARDS:END -->"
@@ -109,17 +160,18 @@ def homepage_preview(path, aa, compass, synced_at, chinese):
         raise ValueError(f"{path.name}: expected one leaderboard preview block")
 
     if chinese:
-        status = f"最近同步于 **{synced_at}（北京时间，UTC+8）**。"
+        status = f"AA 和 Compass 最近同步于 **{synced_at}（北京时间，UTC+8）**。"
         details = "[查看完整榜单与指标说明](docs/leaderboards.md)"
         aa_header = "| 排名 | 模型与推理设置 | 提供方 | Elo ↑ |"
         compass_header = "| 模型 | 平均名次 ↓ | 成功交付率 ↑ | 每题平均输出 token |"
     else:
-        status = f"Last synced **{synced_at} (Beijing time, UTC+8)**."
+        status = f"AA and Compass last synced **{synced_at} (Beijing time, UTC+8)**."
         details = "[Full rankings and metric definitions](docs/leaderboards.md)"
         aa_header = "| Rank | Model and settings | Provider | Elo ↑ |"
         compass_header = "| Model | Average rank ↓ | Execution success rate ↑ | Mean output tokens per task |"
 
     block = [
+        rapidata_block(chinese=chinese), "",
         f"{status} {details}", "",
         "**Code2Video-AA**", "", aa_header, "|---:|---|---|---:|", *aa[:5], "",
         "**Code2Video-Compass · Overall**", "", compass_header, "|---|---:|---:|---:|", *compass[:5],
@@ -139,9 +191,10 @@ def main():
     synced_at = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d %H:%M:%S")
     lines = [
         "# 代码视频模型能力榜单 · Code-to-video leaderboards", "",
-        f"最近同步于 **{synced_at}（北京时间，UTC+8）**。每天北京时间 08:17 计划核对两份官方榜单。"
+        f"AA 和 Compass 最近同步于 **{synced_at}（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。"
         "[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · "
         "[评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)", "",
+        rapidata_block(chinese=True, details=True), "",
         "## Code2Video-AA", "",
         f"产品与品牌短片生成，共 {len(aa)} 个模型设置。按官方 Elo 从高到低排列，保留原站的不确定度。"
         "[Artificial Analysis 原榜](https://artificialanalysis.ai/evaluations/code2video-aa)", "",

@@ -26,7 +26,7 @@ ZH_LINK_LABELS = {
     'article': '文章', 'code': '源码', 'docs': '文档', 'examples': '示例',
     'gallery': '作品', 'history': '历史', 'index': '索引', 'leaderboard': '榜单',
     'license': '许可', 'paper': '论文', 'pricing': '价格', 'proceedings': '会议论文',
-    'project': '项目页', 'release': '发布说明', 'rules': '渲染规则',
+    'project': '项目页', 'release': '发布说明', 'rules': '渲染规则', 'methodology': '评测方法',
     'template': '模板', 'weights': '权重', 'export': '导出', 'book': '配套教材', 'dataset': '数据集',
 }
 
@@ -71,10 +71,10 @@ def expected_outputs() -> dict[Path, str]:
         path = ROOT / file
         if lang == 'zh':
             overview = (f'主清单收录 {core} 个工具与研究项目。'
-                        f'原始资料核对日期为 {reviewed}。')
+                        f'上次统一核对资料的日期为 {reviewed}，后续增补见[变更记录](CHANGELOG.md)。')
         else:
             overview = (f'The main list covers {core} tools and research projects. '
-                        f'Catalog sources reviewed on {reviewed}.')
+                        f'Catalog review dated {reviewed}. [Later additions](CHANGELOG.md).')
         parts = [overview]
         for category, en, zh in CATEGORIES:
             if category == 'comparisons':
@@ -98,6 +98,7 @@ def expected_outputs() -> dict[Path, str]:
             'Structured catalog: https://github.com/orange90/awesome-code2video/blob/main/data/resources.json',
             'Visual guide: https://github.com/orange90/awesome-code2video/blob/main/docs/gallery.md',
             'Chinese project guide: https://github.com/orange90/awesome-code2video/blob/main/docs/project-guide.zh-CN.md',
+            'Model rankings and Rapidata snapshot: https://github.com/orange90/awesome-code2video/blob/main/docs/leaderboards.md',
             'Benchmark comparison: https://github.com/orange90/awesome-code2video/blob/main/docs/benchmarks.zh-CN.md', '',
             'Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.']
     for category, en, _ in CATEGORIES:
