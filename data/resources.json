@@ -203,6 +203,28 @@
       }
     },
     {
+      "id": "cinetic",
+      "name": "cinetic",
+      "category": "frameworks",
+      "year": 2026,
+      "summary_en": "An agent skill and Remotion component kit for launch and update films, with frame and transition review tools.",
+      "summary_zh": "面向产品发布片与功能更新视频的 Remotion Agent 技能和组件库，提供抽帧与转场检查工具。",
+      "links": {
+        "code": "https://github.com/Leonxlnx/cinetic",
+        "examples": "https://github.com/Leonxlnx/cinetic#readme",
+        "release": "https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0"
+      },
+      "date_note": "v2.0.0 published 2026-11-29; not the first release.",
+      "availability": "MIT repository; verify separate terms for source assets and Remotion before reuse.",
+      "profile": "docs/project-guide.zh-CN.md#cinetic",
+      "selection": {
+        "evidence_en": "Author README, launch sample and v2.0.0 release notes; not rendered locally",
+        "evidence_zh": "作者 README、发布样片及 v2.0.0 发布记录；未本地渲染",
+        "use_note_en": "For a launch clip, build a short UI walkthrough with the kit and inspect the frames around one transition before rendering the final cut.",
+        "use_note_zh": "做产品发布短片时，可以用组件库编排一段界面演示，再逐帧检查一个转场，确认焦点没有跳丢。"
+      }
+    },
+    {
       "id": "gpt4motion",
       "name": "GPT4Motion",
       "category": "hybrid",

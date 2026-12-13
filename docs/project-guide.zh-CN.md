@@ -73,6 +73,14 @@ OpenFilm 把镜头和剪辑分开：网页负责画出镜头，`film.html` 负�
 
 **证据：** 官方规范、CLI 文档和 2026-12-08 的 v0.5.5 发布记录；未安装或实跑。
 
+## cinetic
+
+[原始仓库与作者样片](https://github.com/Leonxlnx/cinetic#readme) · [v2.0.0 发布记录](https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0)
+
+cinetic 是基于 Remotion 的 Agent 技能和动效组件库，适合做发布片、更新视频与界面演示。比如先用动态标题和产品界面做一段演示，再用作者文档中的逐帧工具检查一个转场，看看观众的注意力是否还能跟住界面里的目标。它依赖 Remotion，不是独立渲染器。
+
+**证据：** 作者发布样片、README 和版本记录，未在本项目安装或渲染。仓库为 MIT，复用配乐、图标等素材时应另核许可。
+
 ## Editly
 
 [原始仓库](https://github.com/mifi/editly) · [官方示例](https://github.com/mifi/editly/tree/master/examples)
