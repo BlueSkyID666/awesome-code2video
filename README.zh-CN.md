@@ -88,7 +88,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 43 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 44 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 ## 媒体与动画基础
 
@@ -106,6 +106,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [givemotion](https://github.com/givemotion/givemotion) - 面向编程 Agent 的 HTML/CSS/JavaScript 视频引擎，支持帧预览、自动版式检查和本地 MP4 导出。做解释短片时，可以先抽帧检查字幕是否被裁切，再把可编辑的 HTML 工程导出为 MP4。（2026 · 作者文档及演示，未在本项目实跑 · [示例](https://givemotion.org/#styles) · [详解](docs/project-guide.zh-CN.md#givemotion)）
 - [OpenFilm](https://github.com/openfilm/openfilm) - 面向编程 Agent 的 HTML 视频格式和工具链，支持可手动编辑的时间线、可复用的网页镜头与命令行预览。Agent 写好网页镜头后，可以在 film.html 里覆盖标题而不改写镜头，再用命令行生成缩略图总览来检查。（2026 · 官方格式规范、CLI 文档与 v0.5.5 发布记录，未在本项目实跑 · [spec](https://openfilm.dev/spec/) · [guide](https://openfilm.dev/docs/cli/) · [发布说明](https://github.com/openfilm/openfilm/releases/tag/v0.5.5) · [详解](docs/project-guide.zh-CN.md#openfilm)）
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - 指导编程 Agent 制作 Remotion 视频的官方技能。让编程 Agent 修改现有 Remotion 工程时，可以按任务选用字幕或镜头编排规则。（2026 · 官方文档 · [文档](https://www.remotion.dev/docs/agents/skills)）
+- [cinetic](https://github.com/Leonxlnx/cinetic) - 面向产品发布片与功能更新视频的 Remotion Agent 技能和组件库，提供抽帧与转场检查工具。做产品发布短片时，可以用组件库编排一段界面演示，再逐帧检查一个转场，确认焦点没有跳丢。（2026 · 作者 README、发布样片及 v2.0.0 发布记录；未本地渲染 · [示例](https://github.com/Leonxlnx/cinetic#readme) · [发布说明](https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0) · [详解](docs/project-guide.zh-CN.md#cinetic)）
 - [Revideo](https://github.com/midrender/revideo) - 使用 TypeScript 编写场景，提供无界面渲染 API 和 React 预览播放器；仓库已迁移至 midrender。应用需要在 React 里预览，又要在后台渲染同一段 TypeScript 场景时，可以共用一套场景代码。（官方文档 · [文档](https://docs.re.video/) · [详解](docs/project-guide.zh-CN.md#revideo)）
 - [Editly](https://github.com/mifi/editly) - 使用 Node.js 与 FFmpeg 按声明式配置剪辑素材，提供 JSON5、命令行和 JavaScript API。已有一组片段，主要工作是排顺序、设转场时，可以从示例剪辑清单改一份配置。（仓库示例 · [示例](https://github.com/mifi/editly/tree/master/examples) · [详解](docs/project-guide.zh-CN.md#editly)）
 - [Diffusion Studio Core](https://github.com/diffusionstudio/core) - 基于 TypeScript、Canvas 与 WebCodecs 的浏览器视频合成引擎，适合时间轴媒体应用。开发浏览器内的时间轴编辑器时可用它做合成。先核对目标浏览器的媒体能力与无水印导出条款。（官方文档 · [文档](https://docs.diffusion.studio/docs) · [详解](docs/project-guide.zh-CN.md#diffusion-studio-core)）
