@@ -4,7 +4,7 @@ Anyone can [recommend a project](https://github.com/orange90/awesome-code2video/
 
 For a direct catalog pull request, follow the steps below. For each entry, explain when a reader would choose it and identify the source behind that recommendation. Supply `selection.evidence_en/zh` and `selection.use_note_en/zh`. Distinguish a local run, a published sample, documentation and a paper result. Only use a local-run label when you can link the inputs, outputs and environment.
 
-1. Update **data/resources.json** with a stable unique ID, category, concise English and Chinese descriptions, and primary links.
+1. Update **data/resources.json** with a stable unique ID, category, concise English and Chinese descriptions, and primary links. Keep the topic in `category`. Choose one primary `layer` for the main list: `models`, `agents`, `resources`, `frameworks`, `execution` or `evaluation`. Omit `layer` for cost comparisons.
 2. Prefer an author-maintained repository, official documentation, paper, conference proceedings or provider pricing page. Do not invent a code URL when only a paper is available.
 3. Use first public dates only when the linked source establishes them. Distinguish preprint, conference, repository-creation and product-release dates.
 4. Use the comparisons category for footage generators covered in the cost guide. Label adjacent work and closed models. Check code, weights, data and service terms separately before describing availability.

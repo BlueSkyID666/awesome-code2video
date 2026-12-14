@@ -8,18 +8,47 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-START = '<!-- CATALOG:START -->'
-END = '<!-- CATALOG:END -->'
-CATEGORIES = [
-    ('foundations', 'Foundations', '媒体与动画基础'),
-    ('frameworks', 'Video frameworks and agent tools', '视频框架与 Agent 工具'),
-    ('templates', 'Templates and shot recipes', '模板与镜头配方'),
-    ('agents', 'Generation and production agents', '生成与制作 Agent'),
-    ('models', 'Training and structured animation models', '训练与结构化动画模型'),
-    ('hybrid', 'Physics, simulation and code–pixel hybrids', '物理模拟与代码和像素混合路线'),
-    ('benchmarks', 'Benchmarks and evaluation', '基准与评测'),
-    ('comparisons', 'Video-model comparisons', '视频生成模型对照'),
-]
+# Keep the original topic taxonomy for consumers of the JSON catalog.
+CATEGORIES = {'foundations', 'frameworks', 'templates', 'agents', 'models',
+              'hybrid', 'benchmarks', 'comparisons'}
+
+LAYERS = {
+    'models': (
+        'Models', '模型层',
+        'Models learn to turn prompts and references into animation code or editable graphics.',
+        '模型从需求和参考素材生成动画代码或可编辑图形，这里也收录相关训练方法。'),
+    'agents': (
+        'Agents', '智能体层',
+        'Agents plan shots, run tools and revise scenes using previews and error reports.',
+        '智能体拆解任务、规划分镜、调用工具，再根据预览和报错修改场景。'),
+    'resources': (
+        'Knowledge and resources', '知识与资源层',
+        'Skills guide production decisions. Templates and components provide editable shots to reuse.',
+        '技能指南（Skills）说明如何制作，模板和组件提供可以直接修改的镜头。'),
+    'frameworks': (
+        'Authoring frameworks', '创作框架层',
+        'Frameworks let authors express scenes, motion and timing in code.',
+        '创作框架提供编程接口，用代码描述场景、动作和时间线。'),
+    'execution': (
+        'Execution and rendering', '执行与渲染层',
+        'Simulators compute motion. Rendering and media engines turn scenes into frames and combine audio and video.',
+        '模拟器计算运动轨迹，渲染和媒体引擎负责生成画面、合成音视频并编码输出。'),
+    'evaluation': (
+        'Evaluation and feedback', '测评与反馈层',
+        'Benchmarks check delivery, fidelity to the brief and visual quality. Results guide model selection and revisions.',
+        '通过标准任务检查交付情况、需求完成度和画面质量，为选型与修改提供依据。'),
+}
+
+# Preserve existing links to sections in both READMEs.
+OLD_ANCHORS = {
+    'models': [('training-and-structured-animation-models', '训练与结构化动画模型')],
+    'agents': [('generation-and-production-agents', '生成与制作-agent')],
+    'resources': [('templates-and-shot-recipes', '模板与镜头配方')],
+    'frameworks': [('video-frameworks-and-agent-tools', '视频框架与-agent-工具')],
+    'execution': [('foundations', '媒体与动画基础'),
+                  ('physics-simulation-and-codepixel-hybrids', '物理模拟与代码和像素混合路线')],
+    'evaluation': [('benchmarks-and-evaluation', '基准与评测')],
+}
 
 
 ZH_LINK_LABELS = {
@@ -52,12 +81,19 @@ def entry_markdown(item: dict, lang: str, *, in_guide: bool = False) -> str:
 
 
 
-def replace_block(text: str, content: str) -> str:
-    if text.count(START) != 1 or text.count(END) != 1:
-        raise ValueError('Expected one catalog block in each generated document')
-    prefix, rest = text.split(START)
-    _, suffix = rest.split(END)
-    return f'{prefix}{START}\n\n{content}\n\n{END}{suffix}'
+def replace_block(text: str, content: str, marker: str = 'CATALOG') -> str:
+    start = f'<!-- {marker}:START -->'
+    end = f'<!-- {marker}:END -->'
+    if text.count(start) != 1 or text.count(end) != 1:
+        raise ValueError(f'Expected one {marker} block in each generated document')
+    prefix, rest = text.split(start)
+    _, suffix = rest.split(end)
+    return f'{prefix}{start}\n\n{content}\n\n{end}{suffix}'
+
+
+def llm_entry(item: dict) -> str:
+    url = next(iter(item['links'].values()))
+    return f'- [{item["name"]}]({url}): {item["summary_en"]} {item["selection"]["use_note_en"]}'
 
 
 def expected_outputs() -> dict[Path, str]:
@@ -75,15 +111,29 @@ def expected_outputs() -> dict[Path, str]:
         else:
             overview = (f'The main list covers {core} tools and research projects. '
                         f'Catalog review dated {reviewed}. [Later additions](CHANGELOG.md).')
+        if lang == 'zh':
+            overview += ('\n\n本目录按项目的主要用途分为六层，每项只收录一次。'
+                         '例如 [HyperFrames](#创作框架层) 用于编排场景，'
+                         '也提供 [Studio 智能体](https://hyperframes.studio/) 和'
+                         '[可复用组件](https://hyperframes.heygen.com/catalog)。')
+        else:
+            overview += ('\n\nEach project appears once, grouped by its primary role across six layers. '
+                         'For example, [HyperFrames](#authoring-frameworks) supports scene authoring '
+                         'and also offers a [Studio agent](https://hyperframes.studio/) and '
+                         '[reusable components](https://hyperframes.heygen.com/catalog).')
         parts = [overview]
-        for category, en, zh in CATEGORIES:
-            if category == 'comparisons':
-                continue
-            entries = [entry_markdown(r, lang) for r in records if r['category'] == category]
-            if entries:
-                title = zh if lang == 'zh' else en
-                parts.append(f'## {title}\n\n' + '\n'.join(entries))
-        outputs[path] = replace_block(path.read_text(encoding='utf-8'), '\n\n'.join(parts))
+        toc = []
+        for layer, (en, zh, description_en, description_zh) in LAYERS.items():
+            title, description = (zh, description_zh) if lang == 'zh' else (en, description_en)
+            entries = [entry_markdown(r, lang) for r in records if r.get('layer') == layer]
+            anchor = title.lower().replace(' ', '-')
+            toc.append(f'- [{title}](#{anchor})')
+            aliases = [f'<a name="{cn if lang == "zh" else eng}"></a>'
+                       for eng, cn in OLD_ANCHORS[layer]]
+            parts.extend(['\n'.join(aliases), f'## {title}', description, '\n'.join(entries)])
+        source = path.read_text(encoding='utf-8')
+        source = replace_block(source, '\n'.join(toc), marker='LAYERS')
+        outputs[path] = replace_block(source, '\n\n'.join(parts))
 
     guide = ROOT / 'docs/costs-and-tokens.md'
     versions = []
@@ -101,12 +151,13 @@ def expected_outputs() -> dict[Path, str]:
             'Model rankings and Rapidata snapshot: https://github.com/orange90/awesome-code2video/blob/main/docs/leaderboards.md',
             'Benchmark comparison: https://github.com/orange90/awesome-code2video/blob/main/docs/benchmarks.zh-CN.md', '',
             'Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.']
-    for category, en, _ in CATEGORIES:
-        llms.extend(['', f'## {en}', ''])
+    for layer, (title, _, description, _) in LAYERS.items():
+        llms.extend(['', f'## {title}', '', description, ''])
         for item in records:
-            if item['category'] == category:
-                url = next(iter(item['links'].values()))
-                llms.append(f'- [{item["name"]}]({url}): {item["summary_en"]} {item["selection"]["use_note_en"]}')
+            if item.get('layer') == layer:
+                llms.append(llm_entry(item))
+    llms.extend(['', '## Video-model comparisons', ''])
+    llms.extend(llm_entry(item) for item in comparisons)
     outputs[ROOT / 'llms.txt'] = '\n'.join(llms) + '\n'
     return outputs
 

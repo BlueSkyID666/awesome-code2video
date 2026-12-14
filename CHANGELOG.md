@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14
+
+- Grouped the bilingual catalog and llms.txt into six layers. Each main entry has a primary `layer` in the JSON index and retains its original topic in `category`.
+
 ## 2026-12-13
 
 - Added a 60-second project trailer made by GPT-6.3 Astra to the [English](README.md#project-trailer) and [Chinese](README.zh-CN.md#项目宣传片) READMEs and linked both versions from the gallery.

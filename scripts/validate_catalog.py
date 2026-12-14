@@ -11,12 +11,11 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
-from render_catalog import CATEGORIES as CATEGORY_LABELS, expected_outputs
+from render_catalog import CATEGORIES, LAYERS, expected_outputs
 from update_leaderboards import rapidata_block
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = {row[0] for row in CATEGORY_LABELS}
 
 
 def main() -> int:
@@ -42,6 +41,11 @@ def main() -> int:
                 errors.append(f"{item_id}: missing {key}")
         if item.get("category") not in CATEGORIES:
             errors.append(f"{item_id}: unknown category")
+        if item.get("category") == "comparisons":
+            if "layer" in item:
+                errors.append(f"{item_id}: cost comparisons must stay outside the six layers")
+        elif item.get("layer") not in LAYERS:
+            errors.append(f"{item_id}: missing or unknown layer")
         year = item.get("year")
         if year is not None and (not isinstance(year, int) or not 1900 <= year <= reviewed.year):
             errors.append(f"{item_id}: invalid year {year}")

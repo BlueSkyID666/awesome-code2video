@@ -13,45 +13,9 @@ Benchmark comparison: https://github.com/orange90/awesome-code2video/blob/main/d
 
 Text/vision and provider video tokens are distinct billing units. Check upstream licenses, dependencies and dated pricing.
 
-## Foundations
+## Models
 
-- [FFmpeg](https://ffmpeg.org/): Media processing, encoding and compositing infrastructure. When every cut needs the same output format, put the encoding step in a repeatable command.
-- [MoviePy](https://github.com/Zulko/moviepy): Python video editing and composition automation. If each variant uses a different clip, caption or voice-over, put the edit in a Python function and pass in the assets for each cut.
-- [Blender](https://www.blender.org/): Scriptable 3D scenes, animation, rendering and simulation. For a product turntable, script the camera path once and reuse it when the product model changes.
-- [Manim Community](https://github.com/ManimCommunity/manim): Programmatic mathematical animation; the community fork formed in 2020. Use Python to control formulas and geometry. Budget for layout and rendering.
-- [p5.js](https://p5js.org/): JavaScript library for drawing and animating sketches. Try a force or particle sketch from The Nature of Code, change one parameter, then export a short loop with saveGif().
-
-## Video frameworks and agent tools
-
-- [Remotion](https://github.com/remotion-dev/remotion): React-based video compositions, preview, rendering and applications. Use React for parameterized variants. Check company licensing for your use.
-- [Motion Canvas](https://github.com/motion-canvas/motion-canvas): TypeScript generator-based vector animations with voice-over synchronization. Choose it for narrated diagrams when an arrow or label must appear on a particular word. Mark the cues against the recorded narration.
-- [HyperFrames](https://github.com/heygen-com/hyperframes): HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows. Start here if your layout already uses HTML and CSS. Check that each animation can show the right state when the renderer seeks to an arbitrary frame.
-- [givemotion](https://github.com/givemotion/givemotion): HTML/CSS/JavaScript video engine for coding agents, with frame previews, automated layout checks and local MP4 export. For a short explainer, inspect selected frames for clipped captions before exporting the editable HTML project to MP4.
-- [OpenFilm](https://github.com/openfilm/openfilm): An HTML film format and toolchain for coding agents, with a hand-editable timeline, reusable web-page shots and CLI previews. When an agent drafts a web-page shot, override the title in film.html without rewriting the shot, then use the CLI contact sheet to review the edit.
-- [Remotion Agent Skills](https://github.com/remotion-dev/skills): Official guidance for coding agents working in Remotion projects. Give these instructions to a coding agent that edits an existing Remotion composition. Pick the rules that match the task, such as captions or sequencing.
-- [cinetic](https://github.com/Leonxlnx/cinetic): An agent skill and Remotion component kit for launch and update films, with frame and transition review tools. For a launch clip, build a short UI walkthrough with the kit and inspect the frames around one transition before rendering the final cut.
-- [Revideo](https://github.com/midrender/revideo): TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender. Choose it when an app needs both an interactive React preview and unattended rendering of the same TypeScript scene.
-- [Editly](https://github.com/mifi/editly): Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API. Use the example cut lists when your edit is a sequence of supplied clips and transitions that can be described in a configuration file.
-- [Diffusion Studio Core](https://github.com/diffusionstudio/core): TypeScript browser compositing engine using Canvas and WebCodecs for timeline-based media applications. Use it to build a timeline editor in the browser. Check the target browsers’ media support and the terms for exporting without a watermark.
-- [canvas-sketch](https://github.com/mattdesl/canvas-sketch): Renders JavaScript sketches in the browser and exports numbered frames or video. Keep individual frames for compositing, or stream them to FFmpeg to write an MP4 directly.
-
-## Templates and shot recipes
-
-- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft): Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents. Supply UI screenshots and adapt the camera coordinates.
-- [varg code2video templates](https://github.com/vargHQ/code2video-templates): Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes. Match your source material to a template first, such as a message thread for a chat scene. Check whether that template calls a paid media service.
-
-## Generation and production agents
-
-- [LogoMotion](https://arxiv.org/abs/2405.07065): Visually grounded code synthesis and repair for editable logo animation. Use this study to design a review loop for logo reveals. Compare the rendered movement with the shapes and lettering it should preserve.
-- [TheoremExplainAgent](https://arxiv.org/abs/2502.19400): Planning and Manim code generation for long-form theorem explanations; TheoremExplainBench. Study its examples when a proof needs several scenes. Check where each assumption and intermediate step enters the explanation.
-- [Code2Video — Show Lab](https://arxiv.org/abs/2510.01174): Planner/Coder/Critic workflow for educational Manim videos with targeted repairs. Choose this to study teaching agents. Verify mathematical claims after rendering.
-- [EcoVid](https://arxiv.org/abs/2611.40472): Speech timing anchors, geometry feedback and cache-aware context management across video frameworks. Consult the timing and geometry feedback methods when a narrated sequence drifts out of sync or its objects overlap.
-- [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent): Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries. Use it when a narrated lesson needs scene-by-scene revision. Inspect the script and math before retrying an individual scene.
-- [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096): Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head. Prepare the paper sources required by the pipeline. Check narration and slide order.
-- [ALGOGEN](https://arxiv.org/abs/2605.12159): Turns algorithm execution traces into animations with a deterministic renderer. For a sorting or traversal lesson, inspect the sequence of states before adjusting the drawing.
-- [LAVE](https://arxiv.org/abs/2402.10294): Research prototype for editing existing footage with a language-guided agent. Study how footage descriptions help an editor turn a request into a sequence of timeline edits.
-
-## Training and structured animation models
+Models learn to turn prompts and references into animation code or editable graphics.
 
 - [ManimTrainer / ManimAgent](https://arxiv.org/abs/2604.18364): Training and inference study combining SFT, GRPO and render-in-the-loop feedback. Read the training experiments when deciding whether to add render feedback to a Manim training pipeline.
 - [OmniLottie](https://arxiv.org/abs/2603.02138): Structured Lottie tokens for multimodal vector-animation generation; MMLottie-2M. Start with the dataset and author examples when building training pairs for editable vector animation.
@@ -59,14 +23,58 @@ Text/vision and provider video tokens are distinct billing units. Check upstream
 - [SenseNova 6.8 Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video): Open-weight model and production workflow for code-driven short videos; qualitative release. Start here to experiment with downloadable weights for short-video code generation. Use the release examples to set up your own evaluation.
 - [ManimCode](https://arxiv.org/abs/2611.08294): Learns to generate, review and revise Manim programs from render-verified trajectories. Consult the revision trajectories when building training examples that connect an error in a rendered scene to a specific code change.
 
-## Physics, simulation and code–pixel hybrids
+## Agents
 
+Agents plan shots, run tools and revise scenes using previews and error reports.
+
+- [LogoMotion](https://arxiv.org/abs/2405.07065): Visually grounded code synthesis and repair for editable logo animation. Use this study to design a review loop for logo reveals. Compare the rendered movement with the shapes and lettering it should preserve.
+- [TheoremExplainAgent](https://arxiv.org/abs/2502.19400): Planning and Manim code generation for long-form theorem explanations; TheoremExplainBench. Study its examples when a proof needs several scenes. Check where each assumption and intermediate step enters the explanation.
+- [Code2Video — Show Lab](https://arxiv.org/abs/2510.01174): Planner/Coder/Critic workflow for educational Manim videos with targeted repairs. Choose this to study teaching agents. Verify mathematical claims after rendering.
+- [Coda-DaVinci](https://arxiv.org/abs/2611.26595): Task-adaptive 3D proxies, simulation and prompting to guide a video generator. Read this when a shot needs explicit 3D layout or motion guidance. The paper shows how the choice of proxy depends on the task.
+- [EcoVid](https://arxiv.org/abs/2611.40472): Speech timing anchors, geometry feedback and cache-aware context management across video frameworks. Consult the timing and geometry feedback methods when a narrated sequence drifts out of sync or its objects overlap.
+- [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent): Markdown brief to planned, reviewed, rendered and narrated Manim scenes with per-scene retries. Use it when a narrated lesson needs scene-by-scene revision. Inspect the script and math before retrying an individual scene.
+- [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096): Scientific-paper presentation pipeline and benchmark: slides, subtitles, cursor alignment, speech and optional talking head. Prepare the paper sources required by the pipeline. Check narration and slide order.
+- [ALGOGEN](https://arxiv.org/abs/2605.12159): Turns algorithm execution traces into animations with a deterministic renderer. For a sorting or traversal lesson, inspect the sequence of states before adjusting the drawing.
+- [LAVE](https://arxiv.org/abs/2402.10294): Research prototype for editing existing footage with a language-guided agent. Study how footage descriptions help an editor turn a request into a sequence of timeline edits.
+
+## Knowledge and resources
+
+Skills guide production decisions. Templates and components provide editable shots to reuse.
+
+- [Remotion Agent Skills](https://github.com/remotion-dev/skills): Official guidance for coding agents working in Remotion projects. Give these instructions to a coding agent that edits an existing Remotion composition. Pick the rules that match the task, such as captions or sequencing.
+- [cinetic](https://github.com/Leonxlnx/cinetic): An agent skill and Remotion component kit for launch and update films, with frame and transition review tools. For a launch clip, build a short UI walkthrough with the kit and inspect the frames around one transition before rendering the final cut.
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft): Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents. Supply UI screenshots and adapt the camera coordinates.
+- [varg code2video templates](https://github.com/vargHQ/code2video-templates): Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes. Match your source material to a template first, such as a message thread for a chat scene. Check whether that template calls a paid media service.
+
+## Authoring frameworks
+
+Frameworks let authors express scenes, motion and timing in code.
+
+- [MoviePy](https://github.com/Zulko/moviepy): Python video editing and composition automation. If each variant uses a different clip, caption or voice-over, put the edit in a Python function and pass in the assets for each cut.
+- [Blender](https://www.blender.org/): Scriptable 3D scenes, animation, rendering and simulation. For a product turntable, script the camera path once and reuse it when the product model changes.
+- [Manim Community](https://github.com/ManimCommunity/manim): Programmatic mathematical animation; the community fork formed in 2020. Use Python to control formulas and geometry. Budget for layout and rendering.
+- [Remotion](https://github.com/remotion-dev/remotion): React-based video compositions, preview, rendering and applications. Use React for parameterized variants. Check company licensing for your use.
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas): TypeScript generator-based vector animations with voice-over synchronization. Choose it for narrated diagrams when an arrow or label must appear on a particular word. Mark the cues against the recorded narration.
+- [HyperFrames](https://github.com/heygen-com/hyperframes): HTML/CSS/media and seekable animations rendered to deterministic video; agent and Studio workflows. Start here if your layout already uses HTML and CSS. Check that each animation can show the right state when the renderer seeks to an arbitrary frame.
+- [givemotion](https://github.com/givemotion/givemotion): HTML/CSS/JavaScript video engine for coding agents, with frame previews, automated layout checks and local MP4 export. For a short explainer, inspect selected frames for clipped captions before exporting the editable HTML project to MP4.
+- [OpenFilm](https://github.com/openfilm/openfilm): An HTML film format and toolchain for coding agents, with a hand-editable timeline, reusable web-page shots and CLI previews. When an agent drafts a web-page shot, override the title in film.html without rewriting the shot, then use the CLI contact sheet to review the edit.
+- [Revideo](https://github.com/midrender/revideo): TypeScript scenes, headless rendering and a React preview player; canonical repository moved to midrender. Choose it when an app needs both an interactive React preview and unattended rendering of the same TypeScript scene.
+- [Editly](https://github.com/mifi/editly): Node.js/FFmpeg declarative video editing from clips, images, text and audio; JSON5, CLI and JavaScript API. Use the example cut lists when your edit is a sequence of supplied clips and transitions that can be described in a configuration file.
+- [canvas-sketch](https://github.com/mattdesl/canvas-sketch): Renders JavaScript sketches in the browser and exports numbered frames or video. Keep individual frames for compositing, or stream them to FFmpeg to write an MP4 directly.
+- [p5.js](https://p5js.org/): JavaScript library for drawing and animating sketches. Try a force or particle sketch from The Nature of Code, change one parameter, then export a short loop with saveGif().
+
+## Execution and rendering
+
+Simulators compute motion. Rendering and media engines turn scenes into frames and combine audio and video.
+
+- [FFmpeg](https://ffmpeg.org/): Media processing, encoding and compositing infrastructure. When every cut needs the same output format, put the encoding step in a repeatable command.
 - [GPT4Motion](https://arxiv.org/abs/2311.12631): GPT-4 authors Blender physics scripts whose renders condition a diffusion model. Read this when you want the motion of a falling or colliding object to come from a simulation and its appearance from a video model.
 - [MoReGen](https://arxiv.org/abs/2512.04221): Agents, physics simulators and renderers produce code-based motion videos; MoReSet evaluates trajectories. Use MoReSet when the acceptance criterion is an object's trajectory. Compare the simulated movement with the requested path.
-- [Coda-DaVinci](https://arxiv.org/abs/2611.26595): Task-adaptive 3D proxies, simulation and prompting to guide a video generator. Read this when a shot needs explicit 3D layout or motion guidance. The paper shows how the choice of proxy depends on the task.
-- [VisPhyWorld / VisPhyBench](https://github.com/TIGER-AI-Lab/VisPhyWorld): Reconstructs observed motion as executable simulation code. Use the reference scenes to check both appearance and motion when objects collide or pass behind one another.
+- [Diffusion Studio Core](https://github.com/diffusionstudio/core): TypeScript browser compositing engine using Canvas and WebCodecs for timeline-based media applications. Use it to build a timeline editor in the browser. Check the target browsers’ media support and the terms for exporting without a watermark.
 
-## Benchmarks and evaluation
+## Evaluation and feedback
+
+Benchmarks check delivery, fidelity to the brief and visual quality. Results guide model selection and revisions.
 
 - [MMMC / TeachQuiz](https://arxiv.org/abs/2510.01174): Educational video benchmark and knowledge-transfer proxy introduced with Show Lab Code2Video. Use TeachQuiz when evaluating what information a lesson conveys. Treat its quiz score as a proxy when discussing learning outcomes.
 - [Code2Video-Compass](https://arxiv.org/abs/2610.28416): General-purpose code video tasks across text, image and video references. Use it to check how a model handles different reference inputs. Compare results on the same task subset and inspect execution success separately.
@@ -76,6 +84,7 @@ Text/vision and provider video tokens are distinct billing units. Check upstream
 - [DATAREEL](https://arxiv.org/abs/2604.25220): Data table, intent, duration and style reference to executable animated data stories with synchronized subtitles. Use this to evaluate chart stories. Check data accuracy and subtitle timing.
 - [Animation2Code](https://arxiv.org/abs/2606.28593): Reconstructs executable web animations from reference video; separates visual appearance from temporal fidelity. Compare reference reconstruction at the same input frame rate.
 - [VibeVideoBench](https://arxiv.org/abs/2610.35864): End-to-end agent video-delivery benchmark with audio requirements and no image/video generation models available. Compare model plus agent harness. API costs omit rendering and human review.
+- [VisPhyWorld / VisPhyBench](https://github.com/TIGER-AI-Lab/VisPhyWorld): Reconstructs observed motion as executable simulation code. Use the reference scenes to check both appearance and motion when objects collide or pass behind one another.
 - [Rapidata LLM to Animation](https://www.benchmark.ai/llm-to-animation): People compare the opening seven seconds of Three.js animations generated from the same prompt. Use it to compare visual appeal. Check adherence to the brief and audio separately.
 
 ## Video-model comparisons
