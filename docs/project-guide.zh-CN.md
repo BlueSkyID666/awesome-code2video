@@ -61,9 +61,9 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 
 [原始仓库](https://github.com/heygen-com/hyperframes) · [v0.10.45](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45) · [时间线 JSON 规范](https://github.com/heygen-com/hyperframes/blob/v0.10.45/packages/core/schemas/timeline-import.json)
 
-已有粗剪时，可以用转换器先把剪辑时间线写成规范定义的 JSON，再由 `hyperframes init --timeline` 建立可编辑的合成。先用一小段素材检查片段的入点、时长和转场；转换警告可标记被跳过或近似处理的效果。这里的输入是转换后的 JSON，并非直接读取任意剪辑软件原工程，也不承诺无损往返。
+v0.10.45 发布了用于交接剪辑的 `hyperframes-timeline/1` JSON 规范和解析器，可用来检查片段、时长与转场是如何表达的。规范提到的 `hyperframes init --timeline` 尚未随该版本发布；将时间线导入为可编辑工程的命令和 OTIO 转换器是[上游分阶段开发计划](https://github.com/heygen-com/hyperframes/pull/9892)的后续步骤。
 
-**证据：** v0.10.45 发布记录和随版本发布的格式规范；未在本项目安装或试跑导入。
+**证据：** 已核对 v0.10.45 的格式规范、命令行源码与上游 PR；未安装或试跑导入。
 
 ## givemotion
 

@@ -144,10 +144,10 @@
       },
       "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development.",
       "selection": {
-        "evidence_en": "Official documentation, v0.10.45 release and schema; import not tested locally",
-        "evidence_zh": "官方文档、v0.10.45 发布记录与格式规范；未本地验证导入",
-        "use_note_en": "Use it for HTML/CSS motion graphics or start from an existing cut. Convert the cut to the published timeline JSON, then check clip timing and anything the converter skipped.",
-        "use_note_zh": "适合用 HTML/CSS 做动效，也可从已有剪辑开始。先转换为公开格式的时间线 JSON，再核对片段时序及转换器跳过的内容。"
+        "evidence_en": "Official documentation and v0.10.45 schema; CLI import is not in this release",
+        "evidence_zh": "官方文档与 v0.10.45 格式规范；此版本尚无导入命令",
+        "use_note_en": "Use it for HTML/CSS motion graphics. v0.10.45 publishes a timeline JSON format for handing off edits; CLI import into an editable project is still in development.",
+        "use_note_zh": "适合用 HTML/CSS 做动效。v0.10.45 已公开用于交接剪辑的时间线 JSON 格式；用命令行导入为可编辑工程的功能仍在开发中。"
       },
       "profile": "docs/project-guide.zh-CN.md#hyperframes"
     },
