@@ -236,6 +236,29 @@
       }
     },
     {
+      "id": "huashu-art-motion",
+      "name": "Huashu Art Motion",
+      "category": "frameworks",
+      "year": 2026,
+      "summary_en": "A Chinese-first agent skill for code-driven art animation and narrated explainers, with editable scene specifications and timed cues.",
+      "summary_zh": "面向中文创作的代码动画 Agent 技能，用可编辑的场景配置和时间点制作艺术动画与旁白解说。",
+      "links": {
+        "code": "https://github.com/alchaincyf/huashu-art-motion",
+        "example": "https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json",
+        "release": "https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2"
+      },
+      "date_note": "v1.3.2 published 2026-12-11 (storyboard palette lint update, not first release).",
+      "availability": "MIT for code and docs; example media may have separate terms.",
+      "profile": "docs/project-guide.zh-CN.md#huashu-art-motion",
+      "selection": {
+        "evidence_en": "Author documentation and pinned example source; not rendered locally",
+        "evidence_zh": "作者文档及固定版本的示例源码；未本地渲染",
+        "use_note_en": "For a narrated chart, start from the editable JSON and change a value or a cue without rewriting the whole scene.",
+        "use_note_zh": "做旁白图表时，可从可编辑 JSON 入手，单独改一个数据值或一个动效时间点，不用重写整幕。"
+      },
+      "layer": "resources"
+    },
+    {
       "id": "gpt4motion",
       "name": "GPT4Motion",
       "category": "hybrid",

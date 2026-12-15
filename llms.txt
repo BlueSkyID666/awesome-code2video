@@ -43,6 +43,7 @@ Skills guide production decisions. Templates and components provide editable sho
 
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills): Official guidance for coding agents working in Remotion projects. Give these instructions to a coding agent that edits an existing Remotion composition. Pick the rules that match the task, such as captions or sequencing.
 - [cinetic](https://github.com/Leonxlnx/cinetic): An agent skill and Remotion component kit for launch and update films, with frame and transition review tools. For a launch clip, build a short UI walkthrough with the kit and inspect the frames around one transition before rendering the final cut.
+- [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion): A Chinese-first agent skill for code-driven art animation and narrated explainers, with editable scene specifications and timed cues. For a narrated chart, start from the editable JSON and change a value or a cue without rewriting the whole scene.
 - [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft): Product-promo workflow and reusable Remotion shot recipes, previews and editable delivery tools for coding agents. Supply UI screenshots and adapt the camera coordinates.
 - [varg code2video templates](https://github.com/vargHQ/code2video-templates): Agent-readable HTML/Canvas/WebGL/Python templates; local rendering and separately billed generative-footage routes. Match your source material to a template first, such as a message thread for a chat scene. Check whether that template calls a paid media service.
 

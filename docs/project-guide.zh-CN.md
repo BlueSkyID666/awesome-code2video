@@ -81,6 +81,14 @@ cinetic 是基于 Remotion 的 Agent 技能和动效组件库，适合做发布�
 
 **证据：** 作者发布样片、README 和版本记录，未在本项目安装或渲染。仓库为 MIT，复用配乐、图标等素材时应另核许可。
 
+## Huashu Art Motion
+
+[原始仓库和作者样片](https://github.com/alchaincyf/huashu-art-motion#readme) · [可编辑的图表 JSON](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json) · [v1.3.2 发布记录](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2)
+
+这是面向中文创作者的代码动画 Agent 技能。可以先用上游的七秒图表示例看清结构：标题、数据和动效时间点分开写。改一个柱子的数值或高亮出现的时间时，不必重写整幕。Open Design 内置的是这个上游项目的改编版本，不另算一个原始工具。
+
+**证据：** 作者文档及固定版本示例；本项目未安装或渲染。v1.3.2 于 2026-12-11 发布，更新的是分镜色板检查，不是新渲染引擎。
+
 ## Editly
 
 [原始仓库](https://github.com/mifi/editly) · [官方示例](https://github.com/mifi/editly/tree/master/examples)
