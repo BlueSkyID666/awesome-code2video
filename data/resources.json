@@ -138,15 +138,18 @@
       "links": {
         "code": "https://github.com/heygen-com/hyperframes",
         "project": "https://hyperframes.studio/",
-        "rules": "https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx"
+        "rules": "https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx",
+        "timeline_schema": "https://github.com/heygen-com/hyperframes/blob/v0.10.45/packages/core/schemas/timeline-import.json",
+        "release": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45"
       },
       "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development.",
       "selection": {
-        "evidence_en": "Official documentation",
-        "evidence_zh": "官方文档",
-        "use_note_en": "Start here if your layout already uses HTML and CSS. Check that each animation can show the right state when the renderer seeks to an arbitrary frame.",
-        "use_note_zh": "已有 HTML 和 CSS 版式时可以从这里开始。先检查渲染器跳到任意一帧时，动画能否还原到正确状态。"
-      }
+        "evidence_en": "Official documentation, v0.10.45 release and schema; import not tested locally",
+        "evidence_zh": "官方文档、v0.10.45 发布记录与格式规范；未本地验证导入",
+        "use_note_en": "Use it for HTML/CSS motion graphics or start from an existing cut. Convert the cut to the published timeline JSON, then check clip timing and anything the converter skipped.",
+        "use_note_zh": "适合用 HTML/CSS 做动效，也可从已有剪辑开始。先转换为公开格式的时间线 JSON，再核对片段时序及转换器跳过的内容。"
+      },
+      "profile": "docs/project-guide.zh-CN.md#hyperframes"
     },
     {
       "id": "givemotion",

@@ -57,6 +57,14 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 
 一些旧目录使用 redotvideo/revideo 地址；当前原始仓库已经迁到 midrender/revideo，本目录使用新地址。主体采用 MIT。README 还披露了匿名渲染计数及关闭设置，部署前可以查看当前遥测实现。模型调用、外部素材和托管计算另行计费。
 
+## HyperFrames
+
+[原始仓库](https://github.com/heygen-com/hyperframes) · [v0.10.45](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45) · [时间线 JSON 规范](https://github.com/heygen-com/hyperframes/blob/v0.10.45/packages/core/schemas/timeline-import.json)
+
+已有粗剪时，可以用转换器先把剪辑时间线写成规范定义的 JSON，再由 `hyperframes init --timeline` 建立可编辑的合成。先用一小段素材检查片段的入点、时长和转场；转换警告可标记被跳过或近似处理的效果。这里的输入是转换后的 JSON，并非直接读取任意剪辑软件原工程，也不承诺无损往返。
+
+**证据：** v0.10.45 发布记录和随版本发布的格式规范；未在本项目安装或试跑导入。
+
 ## givemotion
 
 [原始仓库](https://github.com/givemotion/givemotion) · [作者发布的演示与生成记录](https://givemotion.org/#styles)
