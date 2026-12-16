@@ -1,6 +1,6 @@
 # 代码视频模型能力榜单 · Code-to-video leaderboards
 
-AA 和 Compass 最近同步于 **2026-12-16 03:34:32（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+AA 和 Compass 最近同步于 **2026-12-16 19:45:33（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
 
 ## Rapidata LLM to Animation
 
