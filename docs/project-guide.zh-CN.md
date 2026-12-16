@@ -57,6 +57,14 @@ Revideo 通过 TypeScript 场景描述图形、文字、媒体和动作，提供
 
 一些旧目录使用 redotvideo/revideo 地址；当前原始仓库已经迁到 midrender/revideo，本目录使用新地址。主体采用 MIT。README 还披露了匿名渲染计数及关闭设置，部署前可以查看当前遥测实现。模型调用、外部素材和托管计算另行计费。
 
+## HyperFrames
+
+[原始仓库](https://github.com/heygen-com/hyperframes) · [v0.10.45](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45) · [时间线 JSON 规范](https://github.com/heygen-com/hyperframes/blob/v0.10.45/packages/core/schemas/timeline-import.json)
+
+v0.10.45 发布了用于交接剪辑的 `hyperframes-timeline/1` JSON 规范和解析器，可用来检查片段、时长与转场是如何表达的。规范提到的 `hyperframes init --timeline` 尚未随该版本发布；将时间线导入为可编辑工程的命令和 OTIO 转换器是[上游分阶段开发计划](https://github.com/heygen-com/hyperframes/pull/9892)的后续步骤。
+
+**证据：** 已核对 v0.10.45 的格式规范、命令行源码与上游 PR；未安装或试跑导入。
+
 ## givemotion
 
 [原始仓库](https://github.com/givemotion/givemotion) · [作者发布的演示与生成记录](https://givemotion.org/#styles)
@@ -80,6 +88,14 @@ OpenFilm 把镜头和剪辑分开：网页负责画出镜头，`film.html` 负�
 cinetic 是基于 Remotion 的 Agent 技能和动效组件库，适合做发布片、更新视频与界面演示。比如先用动态标题和产品界面做一段演示，再用作者文档中的逐帧工具检查一个转场，看看观众的注意力是否还能跟住界面里的目标。它依赖 Remotion，不是独立渲染器。
 
 **证据：** 作者发布样片、README 和版本记录，未在本项目安装或渲染。仓库为 MIT，复用配乐、图标等素材时应另核许可。
+
+## Huashu Motion
+
+[原始仓库](https://github.com/alchaincyf/huashu-motion) · [v0.6.1](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1) · [作者的画面批注演示](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改)
+
+一支片子以 `index.html` 为可编辑源文件。审阅发布片时，可以在浏览器编辑器里暂停到某一帧，点中要改的按钮或字幕。批注会附上时间点、场景、元素和源码位置，供 Agent 修改后回到同一处复查。作者的批注演示用重建界面呈现，代码细节是示意；仓库还提供作者发布的成片供参考。
+
+它与同作者的 Huashu Art Motion 是两个仓库：前者适合在画面里批注、迭代发布片；后者的目录示例重点是用 JSON 调整解说图表与动效时间。这里依据 v0.6.1 的源码和作者文档，未本地安装或渲染。仓库采用 MIT；素材和配乐的复用许可需另核对。
 
 ## Huashu Art Motion
 

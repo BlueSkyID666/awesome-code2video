@@ -138,15 +138,18 @@
       "links": {
         "code": "https://github.com/heygen-com/hyperframes",
         "project": "https://hyperframes.studio/",
-        "rules": "https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx"
+        "rules": "https://github.com/heygen-com/hyperframes/blob/main/docs/concepts/determinism.mdx",
+        "timeline_schema": "https://github.com/heygen-com/hyperframes/blob/v0.10.45/packages/core/schemas/timeline-import.json",
+        "release": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45"
       },
       "date_note": "Public GitHub repository created 2026-03-10; not a claim about internal development.",
       "selection": {
-        "evidence_en": "Official documentation",
-        "evidence_zh": "官方文档",
-        "use_note_en": "Start here if your layout already uses HTML and CSS. Check that each animation can show the right state when the renderer seeks to an arbitrary frame.",
-        "use_note_zh": "已有 HTML 和 CSS 版式时可以从这里开始。先检查渲染器跳到任意一帧时，动画能否还原到正确状态。"
-      }
+        "evidence_en": "Official documentation and v0.10.45 schema; CLI import is not in this release",
+        "evidence_zh": "官方文档与 v0.10.45 格式规范；此版本尚无导入命令",
+        "use_note_en": "Use it for HTML/CSS motion graphics. v0.10.45 publishes a timeline JSON format for handing off edits; CLI import into an editable project is still in development.",
+        "use_note_zh": "适合用 HTML/CSS 做动效。v0.10.45 已公开用于交接剪辑的时间线 JSON 格式；用命令行导入为可编辑工程的功能仍在开发中。"
+      },
+      "profile": "docs/project-guide.zh-CN.md#hyperframes"
     },
     {
       "id": "givemotion",
@@ -233,6 +236,30 @@
         "evidence_zh": "作者 README、发布样片及 v2.0.0 发布记录；未本地渲染",
         "use_note_en": "For a launch clip, build a short UI walkthrough with the kit and inspect the frames around one transition before rendering the final cut.",
         "use_note_zh": "做产品发布短片时，可以用组件库编排一段界面演示，再逐帧检查一个转场，确认焦点没有跳丢。"
+      }
+    },
+    {
+      "id": "huashu-motion",
+      "name": "Huashu Motion",
+      "category": "frameworks",
+      "layer": "resources",
+      "year": 2026,
+      "summary_en": "A coding-agent skill and browser editor for product launch films built as editable HTML, with on-frame review comments.",
+      "summary_zh": "面向产品发布片的编程 Agent 技能和浏览器编辑器，影片以可编辑 HTML 保存，支持在画面上批注。",
+      "links": {
+        "code": "https://github.com/alchaincyf/huashu-motion",
+        "demo": "https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改",
+        "release": "https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1",
+        "license": "https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/LICENSE"
+      },
+      "date_note": "v0.6.1 published 2026-11-23; not the first release.",
+      "availability": "MIT repository; verify separate rights for supplied footage, music and samples.",
+      "profile": "docs/project-guide.zh-CN.md#huashu-motion",
+      "selection": {
+        "evidence_en": "Tagged skill, author documentation and sample; not run locally",
+        "evidence_zh": "固定版本的技能源码、作者文档及样片；未本地实跑",
+        "use_note_en": "Use it when reviewing an agent-made launch clip: point to an element on a paused frame and send a timestamped note so the agent knows where to revise the HTML.",
+        "use_note_zh": "审阅 Agent 制作的发布片时，可暂停到有问题的一帧，点中具体元素留下带时间点的批注，让 Agent 知道该改哪段 HTML。"
       }
     },
     {
