@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 45 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 46 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -133,6 +133,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - 指导编程 Agent 制作 Remotion 视频的官方技能。让编程 Agent 修改现有 Remotion 工程时，可以按任务选用字幕或镜头编排规则。（2026 · 官方文档 · [文档](https://www.remotion.dev/docs/agents/skills)）
 - [cinetic](https://github.com/Leonxlnx/cinetic) - 面向产品发布片与功能更新视频的 Remotion Agent 技能和组件库，提供抽帧与转场检查工具。做产品发布短片时，可以用组件库编排一段界面演示，再逐帧检查一个转场，确认焦点没有跳丢。（2026 · 作者 README、发布样片及 v2.0.0 发布记录；未本地渲染 · [示例](https://github.com/Leonxlnx/cinetic#readme) · [发布说明](https://github.com/Leonxlnx/cinetic/releases/tag/v2.0.0) · [详解](docs/project-guide.zh-CN.md#cinetic)）
+- [Huashu Motion](https://github.com/alchaincyf/huashu-motion) - 面向产品发布片的编程 Agent 技能和浏览器编辑器，影片以可编辑 HTML 保存，支持在画面上批注。审阅 Agent 制作的发布片时，可暂停到有问题的一帧，点中具体元素留下带时间点的批注，让 Agent 知道该改哪段 HTML。（2026 · 固定版本的技能源码、作者文档及样片；未本地实跑 · [demo](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改) · [发布说明](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1) · [许可](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/LICENSE) · [详解](docs/project-guide.zh-CN.md#huashu-motion)）
 - [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) - 面向中文创作的代码动画 Agent 技能，用可编辑的场景配置和时间点制作艺术动画与旁白解说。做旁白图表时，可从可编辑 JSON 入手，单独改一个数据值或一个动效时间点，不用重写整幕。（2026 · 作者文档及固定版本的示例源码；未本地渲染 · [example](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json) · [发布说明](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2) · [详解](docs/project-guide.zh-CN.md#huashu-art-motion)）
 - [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - 面向产品宣传片的 Remotion 镜头配方、预览与制作工作流，支持可继续编辑的交付。需要自己的产品截图，还要按界面位置调整镜头。（作者成片与模板 · [作品](https://vincentwei1021.github.io/video-shotcraft/) · [模板](https://github.com/Vincentwei1021/video-shotcraft/tree/main/template) · [详解](docs/project-guide.zh-CN.md#video-shotcraft)）
 - [varg code2video templates](https://github.com/vargHQ/code2video-templates) - Agent 可读的 HTML、Canvas、WebGL 和 Python 模板，区分本地渲染与需付费服务的生成素材路线。手里有对话记录时，可先挑聊天场景模板，再核对该模板是否要调用付费素材服务。（模板索引 · [索引](https://github.com/vargHQ/code2video-templates/blob/master/AGENTS.md) · [详解](docs/project-guide.zh-CN.md#varg-code2video-templates)）

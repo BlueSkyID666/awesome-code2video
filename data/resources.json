@@ -239,6 +239,30 @@
       }
     },
     {
+      "id": "huashu-motion",
+      "name": "Huashu Motion",
+      "category": "frameworks",
+      "layer": "resources",
+      "year": 2026,
+      "summary_en": "A coding-agent skill and browser editor for product launch films built as editable HTML, with on-frame review comments.",
+      "summary_zh": "面向产品发布片的编程 Agent 技能和浏览器编辑器，影片以可编辑 HTML 保存，支持在画面上批注。",
+      "links": {
+        "code": "https://github.com/alchaincyf/huashu-motion",
+        "demo": "https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改",
+        "release": "https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1",
+        "license": "https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/LICENSE"
+      },
+      "date_note": "v0.6.1 published 2026-11-23; not the first release.",
+      "availability": "MIT repository; verify separate rights for supplied footage, music and samples.",
+      "profile": "docs/project-guide.zh-CN.md#huashu-motion",
+      "selection": {
+        "evidence_en": "Tagged skill, author documentation and sample; not run locally",
+        "evidence_zh": "固定版本的技能源码、作者文档及样片；未本地实跑",
+        "use_note_en": "Use it when reviewing an agent-made launch clip: point to an element on a paused frame and send a timestamped note so the agent knows where to revise the HTML.",
+        "use_note_zh": "审阅 Agent 制作的发布片时，可暂停到有问题的一帧，点中具体元素留下带时间点的批注，让 Agent 知道该改哪段 HTML。"
+      }
+    },
+    {
       "id": "huashu-art-motion",
       "name": "Huashu Art Motion",
       "category": "frameworks",

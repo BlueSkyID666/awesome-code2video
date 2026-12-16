@@ -89,6 +89,14 @@ cinetic 是基于 Remotion 的 Agent 技能和动效组件库，适合做发布�
 
 **证据：** 作者发布样片、README 和版本记录，未在本项目安装或渲染。仓库为 MIT，复用配乐、图标等素材时应另核许可。
 
+## Huashu Motion
+
+[原始仓库](https://github.com/alchaincyf/huashu-motion) · [v0.6.1](https://github.com/alchaincyf/huashu-motion/releases/tag/v0.6.1) · [作者的画面批注演示](https://github.com/alchaincyf/huashu-motion/blob/v0.6.1/README.md#指着画面改)
+
+一支片子以 `index.html` 为可编辑源文件。审阅发布片时，可以在浏览器编辑器里暂停到某一帧，点中要改的按钮或字幕。批注会附上时间点、场景、元素和源码位置，供 Agent 修改后回到同一处复查。作者的批注演示用重建界面呈现，代码细节是示意；仓库还提供作者发布的成片供参考。
+
+它与同作者的 Huashu Art Motion 是两个仓库：前者适合在画面里批注、迭代发布片；后者的目录示例重点是用 JSON 调整解说图表与动效时间。这里依据 v0.6.1 的源码和作者文档，未本地安装或渲染。仓库采用 MIT；素材和配乐的复用许可需另核对。
+
 ## Huashu Art Motion
 
 [原始仓库和作者样片](https://github.com/alchaincyf/huashu-art-motion#readme) · [可编辑的图表 JSON](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/scripts/engine/examples/t3_finance_chart.json) · [v1.3.2 发布记录](https://github.com/alchaincyf/huashu-art-motion/releases/tag/v1.3.2)
