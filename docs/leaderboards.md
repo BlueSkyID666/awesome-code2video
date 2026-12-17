@@ -1,6 +1,6 @@
 # 代码视频模型能力榜单 · Code-to-video leaderboards
 
-AA 和 Compass 最近同步于 **2026-12-16 19:45:33（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
+AA 和 Compass 最近同步于 **2026-12-17 13:55:32（北京时间，UTC+8）**。每天北京时间 08:17 计划核对这两份官方榜单。[最近同步记录](https://github.com/orange90/awesome-code2video/actions/workflows/update-leaderboards.yml) · [评测方法、历史费用与 token 快照](benchmarks.zh-CN.md)
 
 ## Rapidata LLM to Animation
 
@@ -38,7 +38,7 @@ This dated snapshot measures viewing preference. Scores cannot be compared acros
 | 10 | MiMo-V2.6-Flash | Xiaomi | 1052 ± 20 |
 | 11 | MiMo-V2.6-Pro | Xiaomi | 1052 ± 20 |
 | 12 | Kimi K3 (Max) | Kimi | 1041 ± 20 |
-| 13 | GLM-5.3 (Max) | Z AI | 1034 ± 20 |
+| 13 | GLM-5.3 (Max) | Z.ai | 1034 ± 20 |
 | 14 | GPT-6 Luna (Max) | OpenAI | 1030 ± 20 |
 | 15 | Qwen3.8 Max (0902) | Alibaba | 1021 ± 20 |
 | 16 | Inkling 2 Small | Thinking Machines | 1020 ± 15 |
@@ -46,7 +46,7 @@ This dated snapshot measures viewing preference. Scores cannot be compared acros
 | 18 | Step 5 | StepFun | 1017 ± 20 |
 | 19 | GPT-5.5 (Xhigh) | OpenAI | 1000 ± 0 |
 | 20 | Muse Wonder (Max) | Meta | 997 ± 20 |
-| 21 | GLM-5.3-Flash (Max) | Z AI | 975 ± 20 |
+| 21 | GLM-5.3-Flash (Max) | Z.ai | 975 ± 20 |
 | 22 | Qwen3.8 27B (Xhigh) | Alibaba | 949 ± 20 |
 | 23 | Mistral Large 4 Preview | Mistral | 931 ± 20 |
 | 24 | Gemini 3.8 Flash (High) | Google | 899 ± 20 |
