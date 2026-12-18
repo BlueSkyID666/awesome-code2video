@@ -125,6 +125,14 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 
 代码许可证是 MPL-2.0；当前 README 另外说明了渲染水印和付费去水印密钥。评估成本时，应把源码许可、输出要求和实际采用的渲染方案分别核对。浏览器功能支持及部署所需的跨源隔离设置，也要按官方文档确认。
 
+## OpenVideoHarness
+
+[项目仓库](https://github.com/ZLHad/OpenVideoHarness) · [v0.12.0 发布记录](https://github.com/ZLHad/OpenVideoHarness/releases/tag/v0.12.0) · [作者 Studio 演示](https://zlhad.top/OpenVideoHarness/docs/site/?lang=en#studio) · [固定版本的版本对比文档](https://github.com/ZLHad/OpenVideoHarness/blob/d606fec469c57acf3c058e2757bef1b91ff95102/docs/project-format.md)
+
+如果只想改 5–8 秒的画面、保留其他画面和原声，可以在 Studio 按时间段留意见，再对照修改前后的成片。v0.12.0 之后的 12 月 13 日源码提交记录了 `versions audit`：分别比较两版的画面、声音和时序，标出指定范围之外的差异，把无法确认的片段留给人复看。该命令的证据来自固定源码提交，不归入 v0.12.0 的已发布功能。
+
+目录依据作者的发布记录、演示和源码文档，未安装或本地渲染。仓库源码为 MIT；配乐、素材及可选在线服务的费用和许可需另核对。
+
 ## Manim Video Agent
 
 [原始仓库](https://github.com/aviasthana1/manim-video-agent)

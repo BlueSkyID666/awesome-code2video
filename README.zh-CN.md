@@ -93,7 +93,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 
 <!-- CATALOG:START -->
 
-主清单收录 46 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
+主清单收录 47 个工具与研究项目。上次统一核对资料的日期为 2026-12-05，后续增补见[变更记录](CHANGELOG.md)。
 
 本目录按项目的主要用途分为六层，每项只收录一次。例如 [HyperFrames](#创作框架层) 用于编排场景，也提供 [Studio 智能体](https://hyperframes.studio/) 和[可复用组件](https://hyperframes.heygen.com/catalog)。
 
@@ -120,6 +120,7 @@ Show Lab 的 Code2Video、HeyGen Code2Video Benchmark、Code2Video-AA、Code2Vid
 - [Code2Video — Show Lab](https://arxiv.org/abs/2510.01174) - 使用 Planner、Coder、Critic 组织教育动画，并修复代码和视觉布局。适合研究教学 Agent，成片中的推导仍需校验。（2025 · 论文与作者样片 · [会议论文](https://proceedings.mlr.press/v306/chen26bx.html) · [源码](https://github.com/showlab/Code2Video) · [项目页](https://showlab.github.io/Code2Video/) · [详解](docs/project-guide.zh-CN.md#show-lab-code2video)）
 - [Coda-DaVinci](https://arxiv.org/abs/2611.26595) - 按任务选择三维代理、模拟和提示方式，引导视频生成模型。镜头需要明确的三维布局或运动约束时，可以按论文中的任务对照，判断要给视频模型提供哪种三维参考。（2026 · 原始论文）
 - [EcoVid](https://arxiv.org/abs/2611.40472) - 使用语音时间锚点、几何反馈与缓存感知上下文管理改善跨框架制作流程。制作连续讲解镜头时，如果配音和动作错位，或图形相互遮挡，可以借鉴论文的时间锚点和几何反馈方法。（2026 · 原始论文）
+- [OpenVideoHarness](https://github.com/ZLHad/OpenVideoHarness) - 面向编程 Agent 的多引擎视频工作台，把可编辑源码和成片放在同一项目中，支持按镜头或时间段审阅。只想改一个镜头时可用。v0.12.0 之后的固定源码版本记录了如何分别核对画面和声音是否在指定范围外发生变化；无法判断的差异仍需人工复看。（2026 · 固定版本的发布记录、作者 Studio 演示及版本对比文档；未本地实跑 · [发布说明](https://github.com/ZLHad/OpenVideoHarness/releases/tag/v0.12.0) · [demo](https://zlhad.top/OpenVideoHarness/docs/site/?lang=en#studio) · [revision_docs](https://github.com/ZLHad/OpenVideoHarness/blob/d606fec469c57acf3c058e2757bef1b91ff95102/docs/project-format.md) · [详解](docs/project-guide.zh-CN.md#openvideoharness)）
 - [Manim Video Agent](https://github.com/aviasthana1/manim-video-agent) - 从 Markdown brief 出发，规划、检查、渲染并配音 Manim 场景，支持按场景重试。带配音的课程需要分场景返工时，可先核对讲稿与公式，再单独重试有问题的一幕。（项目仓库 · [详解](docs/project-guide.zh-CN.md#manim-video-agent)）
 - [Paper2Video / PaperTalker](https://arxiv.org/abs/2510.05096) - 论文演讲视频工作流与评测，组织幻灯片、字幕、指针、语音及可选人物讲解。按管线要求准备论文源文件，核对讲解、图表与页序。（2025 · 论文与作者样片 · [源码](https://github.com/showlab/Paper2Video) · [项目页](https://showlab.github.io/Paper2Video/) · [详解](docs/project-guide.zh-CN.md#paper2video-papertalker)）
 - [ALGOGEN](https://arxiv.org/abs/2605.12159) - 先用 Python 记录算法执行轨迹，再按指定布局渲染动画。讲排序或遍历时，可先逐步核对元素状态，再调整画面布局。（2026 · 原始论文）
