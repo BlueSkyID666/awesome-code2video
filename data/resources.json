@@ -809,6 +809,30 @@
       }
     },
     {
+      "id": "open-video-harness",
+      "name": "OpenVideoHarness",
+      "category": "agents",
+      "layer": "agents",
+      "year": 2026,
+      "summary_en": "A multi-engine video workspace for coding agents that keeps editable source and exports together and supports review by shot or time range.",
+      "summary_zh": "面向编程 Agent 的多引擎视频工作台，把可编辑源码和成片放在同一项目中，支持按镜头或时间段审阅。",
+      "links": {
+        "code": "https://github.com/ZLHad/OpenVideoHarness",
+        "release": "https://github.com/ZLHad/OpenVideoHarness/releases/tag/v0.12.0",
+        "demo": "https://zlhad.top/OpenVideoHarness/docs/site/?lang=en#studio",
+        "revision_docs": "https://github.com/ZLHad/OpenVideoHarness/blob/d606fec469c57acf3c058e2757bef1b91ff95102/docs/project-format.md"
+      },
+      "date_note": "v0.12.0 published 2026-12-09; revision-audit documentation is from a later, pinned Dec 13 source commit.",
+      "availability": "MIT source; check the terms of selected render inputs and optional model or media services separately.",
+      "profile": "docs/project-guide.zh-CN.md#openvideoharness",
+      "selection": {
+        "evidence_en": "Tagged release, author Studio demo and pinned revision docs; not run locally",
+        "evidence_zh": "固定版本的发布记录、作者 Studio 演示及版本对比文档；未本地实跑",
+        "use_note_en": "Use it when you need to revise only one shot. The pinned source after v0.12.0 documents separate picture and audio comparisons against the requested time range; uncertain differences still need human review.",
+        "use_note_zh": "只想改一个镜头时可用。v0.12.0 之后的固定源码版本记录了如何分别核对画面和声音是否在指定范围外发生变化；无法判断的差异仍需人工复看。"
+      }
+    },
+    {
       "id": "manim-video-agent",
       "name": "Manim Video Agent",
       "category": "agents",
