@@ -833,6 +833,28 @@
       }
     },
     {
+      "id": "orkas-video-studio",
+      "name": "OrkasVideoStudio",
+      "category": "agents",
+      "layer": "agents",
+      "year": null,
+      "summary_en": "A local video toolkit that lets a coding agent trim footage, compose scenes, add captions and render MP4 via CLI or MCP.",
+      "summary_zh": "让编程 Agent 通过 CLI 或 MCP 在本地剪辑素材、编排场景、添加字幕并渲染 MP4 的视频工具。",
+      "links": {
+        "code": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+        "docs": "https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/README.md",
+        "license": "https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/LICENSE"
+      },
+      "availability": "MIT source. Node.js and FFmpeg are required. Optional provider-based media generation may incur charges.",
+      "profile": "docs/project-guide.zh-CN.md#orkasvideostudio",
+      "selection": {
+        "evidence_en": "Pinned official README and MIT license; no local reproduction",
+        "evidence_zh": "固定版本的官方 README 与 MIT 许可证；未本地实跑",
+        "use_note_en": "Use it when an existing coding agent needs to trim and caption supplied footage, then check and deliver a local MP4. Editing and captions do not require provider keys.",
+        "use_note_zh": "已经有录屏或实拍素材时，可让现有编程 Agent 剪出片段并添加字幕，检查成片后交付本地 MP4。剪辑和字幕无需媒体供应商密钥。"
+      }
+    },
+    {
       "id": "manim-video-agent",
       "name": "Manim Video Agent",
       "category": "agents",

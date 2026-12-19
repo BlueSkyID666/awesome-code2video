@@ -15,6 +15,7 @@
 | 修改 Agent 生成的网页镜头并保留源镜头 | OpenFilm | 可编辑的 film.html 时间线、网页镜头和命令行缩略图总览 |
 | 已有素材自动剪辑 | Editly | 视频、图片、音频与剪辑配置 |
 | 浏览器里的时间轴编辑器 | Diffusion Studio Core | 时间轴、交互界面、浏览器媒体能力与部署设置 |
+| 用编程 Agent 剪辑已有录屏并添加字幕 | OrkasVideoStudio | 本地素材、剪辑说明、Node.js 与 FFmpeg |
 | 带配音的数学或算法解释 | Manim Video Agent、Show Lab Code2Video | 内容、知识核验、布局检查、模型与声音服务配置 |
 | 论文演讲视频 | Paper2Video / PaperTalker | 管线所需论文源文件、讲稿及可选参考媒体 |
 | 数据驱动的图表叙事 | DATAREEL | 数据表、表达意图、时长与风格参考 |
@@ -132,6 +133,14 @@ Diffusion Studio Core 使用 TypeScript、Canvas 和 WebCodecs 在浏览器里�
 如果只想改 5–8 秒的画面、保留其他画面和原声，可以在 Studio 按时间段留意见，再对照修改前后的成片。v0.12.0 之后的 12 月 13 日源码提交记录了 `versions audit`：分别比较两版的画面、声音和时序，标出指定范围之外的差异，把无法确认的片段留给人复看。该命令的证据来自固定源码提交，不归入 v0.12.0 的已发布功能。
 
 目录依据作者的发布记录、演示和源码文档，未安装或本地渲染。仓库源码为 MIT；配乐、素材及可选在线服务的费用和许可需另核对。
+
+## OrkasVideoStudio
+
+[独立项目仓库](https://github.com/Orkas-AI/Orkas-VideoStudio) · [固定版本的功能和安装说明](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/README.md) · [MIT 许可证](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/3bedf938fa23e3cbaa62791accc55853d61dbf7e/LICENSE)
+
+如果已经录好一段产品演示，可以把录屏和剪辑说明交给现有编程 Agent。它可通过 CLI 或 MCP 调用时间线和媒体编辑工具，裁剪片段、添加字幕并渲染本地 MP4。检查每个场景和字幕的位置，再把确认后的版本交付。该例依据上游文档，没有本地实跑。
+
+源码为 MIT。需要 Node.js 22 或更新版本以及 FFmpeg 和 ffprobe。剪辑和字幕制作无需媒体供应商密钥。可选的图片、视频或语音生成使用自行配置的供应商账户，可能另行计费。
 
 ## Manim Video Agent
 
